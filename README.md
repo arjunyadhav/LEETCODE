@@ -6,3 +6,6 @@ Leetcode answer that i learned and solved
 
 ## leet9.py(PALLINDROME NUMBER)
    --> used two point left and right and each time left and right value is checked and if they are same then the process continues by removing the first and last digit else it is shown False and for negetive number its False from the begening
+
+## leet14.py(LONGEST COMMON PREFIX)
+   --> to find the longest common pefix first take a first string as limit and refernce and after check each letter of the string throgh all the wordsin the list and then if there exist any word which does not have same letter then return result and also return if the length of the string has reached same a the loop
