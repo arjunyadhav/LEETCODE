@@ -12,3 +12,6 @@ Leetcode answer that i learned and solved
 
 ## leet6.py(ZIG ZAG)
    --> it was easy to find the first and last line(n-1)*2 but the  middle part was a little bit tricky it required many complex soloution and one simpe equatoon i got it by referig to other peaople in leetcode
+
+## leet7.py
+   --> it was very simple and didnt require much time to think first i found of the number is negative or not then done the rev operaion of number and printed the rev if the given no was negatie then it will produce negative input else positive and i came accross a limitation where the number should be less than or greater than 2^32 and also cleared that task
