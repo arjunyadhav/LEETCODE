@@ -9,3 +9,6 @@ Leetcode answer that i learned and solved
 
 ## leet14.py(LONGEST COMMON PREFIX)
    --> to find the longest common pefix first take a first string as limit and refernce and after check each letter of the string throgh all the wordsin the list and then if there exist any word which does not have same letter then return result and also return if the length of the string has reached same a the loop
+
+## leet6.py(ZIG ZAG)
+   --> it was easy to find the first and last line(n-1)*2 but the  middle part was a little bit tricky it required many complex soloution and one simpe equatoon i got it by referig to other peaople in leetcode
