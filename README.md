@@ -1,17 +1,13 @@
-# LEETCODE
-Leetcode answer that i learned and solved
+# LeetCode practice
 
-## leet3.py(LONGEST SUBSTRING IN A STRING WITHOUT REPEATATION)
-   --> used slinding window protocol,took two pointer(left and right) and then iterated through the string using r and used set to store data and each time there comes a value thats already present in the set then it will increment the let value and remove the letter from the set ( it will remove the values that are present before the value ) and finally after each iteration it will update the result length and comapre the result with previous result legnth using max(res,right-left+1)
+Python problem-solving practice and notes on algorithmic approaches.
 
-## leet9.py(PALLINDROME NUMBER)
-   --> used two point left and right and each time left and right value is checked and if they are same then the process continues by removing the first and last digit else it is shown False and for negetive number its False from the begening
+| Problem | File | Approach |
+|---|---|---|
+| 3. Longest Substring Without Repeating Characters | [leet3.py](leet3.py) | Sliding window and set |
+| 9. Palindrome Number | [leet9.py](leet9.py) | Compare outer digits; reject negative numbers |
+| 14. Longest Common Prefix | [leet14.py](leet14.py) | Compare characters across strings |
+| 6. Zigzag Conversion | [leet6.py](leet6.py) | Index patterns with cycle length `2 × (rows − 1)`; approach informed by community solutions |
+| 7. Reverse Integer | [leet7.py](leet7.py) | Reverse digits, preserve sign and account for integer range |
 
-## leet14.py(LONGEST COMMON PREFIX)
-   --> to find the longest common pefix first take a first string as limit and refernce and after check each letter of the string throgh all the wordsin the list and then if there exist any word which does not have same letter then return result and also return if the length of the string has reached same a the loop
-
-## leet6.py(ZIG ZAG)
-   --> it was easy to find the first and last line(n-1)*2 but the  middle part was a little bit tricky it required many complex soloution and one simpe equatoon i got it by referig to other peaople in leetcode
-
-## leet7.py
-   --> it was very simple and didnt require much time to think first i found of the number is negative or not then done the rev operaion of number and printed the rev if the given no was negatie then it will produce negative input else positive and i came accross a limitation where the number should be less than or greater than 2^32 and also cleared that task
+These notes describe learning approaches, not verified benchmark results. See the source files for implementations.
